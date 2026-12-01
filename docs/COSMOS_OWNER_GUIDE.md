@@ -64,3 +64,8 @@ Admin login, property price/details edits, photo upload and cover display, and t
 ## Git connection checkpoint — 24 November 2026
 
 The owner connected this repository to the existing Cosmos Vercel project. This documentation commit is the automatic-deployment verification trigger; check Vercel's deployment record for this commit before marking automation as fully verified.
+
+
+## Content editing moved to Sanity — 1 December 2026
+
+Use https://cosmos-real-estate-content.sanity.studio/ for properties, photos, prices and public settings. The existing /admin/ remains the private enquiry workspace. See [SANITY_CONTENT.md](SANITY_CONTENT.md) for the current editing and rollback guide.

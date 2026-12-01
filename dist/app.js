@@ -21,7 +21,7 @@ const t={...translations[lang],...contactCopy[lang],...liveCopy[lang]};
 if(/^#[0-9a-f]{6}$/i.test(siteSettings.primary_color||''))document.documentElement.style.setProperty('--ink',siteSettings.primary_color);
 if(/^#[0-9a-f]{6}$/i.test(siteSettings.accent_color||''))document.documentElement.style.setProperty('--accent',siteSettings.accent_color);
 const contactEmail=siteSettings.contact_email||'mngmntstd@gmail.com';
-const whatsappNumber=siteSettings.whatsapp_number||'233501206171';
+const whatsappNumber=/^[1-9]\d{7,14}$/.test(siteSettings.whatsapp_number||'')?siteSettings.whatsapp_number:'233501206171';
 const whatsappLink=(message='Hello Cosmos, I would like to enquire about a property.')=>'https://wa.me/'+whatsappNumber+'?text='+encodeURIComponent(message);
 const emailLink=(subject='Cosmos Real Estate enquiry',body='')=>'mailto:'+encodeURIComponent(contactEmail)+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
 const h=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
