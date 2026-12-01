@@ -4,7 +4,7 @@ import {properties,articles} from './src/data.js';
 const root=fileURLToPath(new URL('.',import.meta.url));
 const dist=root+'dist/';
 await mkdir(dist,{recursive:true});
-for(const name of ['app.js','data.js','i18n.js','styles.css','config.js','backend.js','admin.js','admin.css']) await copyFile(root+'src/'+name,dist+name);
+for(const name of ['app.js','data.js','i18n.js','styles.css','config.js','backend.js','content.js','admin.js','admin.css']) await copyFile(root+'src/'+name,dist+name);
 const routes=['','properties','portfolio','insights','about','contact',...properties.map(p=>'properties/'+p.slug),...articles.map(a=>'insights/'+a.slug)];
 for(const route of routes){
   await mkdir(dist+route,{recursive:true});

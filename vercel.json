@@ -34,7 +34,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://iylhpckitjozlxgqzflk.supabase.co; connect-src 'self' https://iylhpckitjozlxgqzflk.supabase.co; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'"
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://iylhpckitjozlxgqzflk.supabase.co https://cdn.sanity.io https://cosmos-real-estate-demo.vercel.app; connect-src 'self' https://iylhpckitjozlxgqzflk.supabase.co https://4b29j4pd.apicdn.sanity.io; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'"
         }
       ]
     }
